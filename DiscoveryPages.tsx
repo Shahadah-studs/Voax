@@ -32,7 +32,7 @@ function PageFrame({children,active="explore",embedded=false}:{children:React.Re
   if(embedded)return <>{children}</>;
   return <div className="discovery-shell">
     <aside className="discovery-rail">
-      <a className="discovery-brand" href="/app" aria-label="Back to Voax"><img src="/logo.svg" alt="Voax"/></a>
+      <a className="discovery-brand" href="/app" aria-label="Back to Voax"><img src="/logo.svg" alt="Voax icon"/></a>
       <a className={active==="explore"?"selected":""} href="/explore" title="Explore"><Icon name="search" size={19}/></a>
       {active==="admin" && <a className="selected" href="/admin" title="Admin"><Icon name="shield-check" size={19}/></a>}{active==="mod" && <a className="selected" href="/mod" title="Moderation"><Icon name="shield" size={19}/></a>}
       <div className="discovery-rail-spacer"/>
